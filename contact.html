@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Flames Pizzeria</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="assets/logo.jpg">
+</head>
+<body>
+    <header>
+        <div class="container nav">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.jpg" alt="Flames Pizzeria Logo">
+                <span>Flames</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="mobile-nav-toggle">☰</div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-padding" style="padding-top: 150px;">
+            <div class="container">
+                <div class="text-center reveal">
+                    <h1 class="section-title">Get in Touch</h1>
+                    <p class="section-subtitle">Have a question? Want to book a rooftop party? Reach out to us and we'll stoke the fire for you.</p>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 60px;">
+                    <!-- Contact Info -->
+                    <div class="reveal">
+                        <h2 style="font-size: 2rem; text-transform: uppercase; margin-bottom: 30px; color: var(--primary-color);">Contact Details</h2>
+                        <ul style="color: #eee; font-size: 1.1rem;">
+                            <li style="margin-bottom: 25px;">
+                                <strong style="display: block; color: var(--secondary-color); text-transform: uppercase; font-size: 0.9rem;">Address:</strong>
+                                123 Pizza Street, Skyview Rooftop,<br>Food District, NY 10001
+                            </li>
+                            <li style="margin-bottom: 25px;">
+                                <strong style="display: block; color: var(--secondary-color); text-transform: uppercase; font-size: 0.9rem;">Phone:</strong>
+                                +1 (234) 567-890
+                            </li>
+                            <li style="margin-bottom: 25px;">
+                                <strong style="display: block; color: var(--secondary-color); text-transform: uppercase; font-size: 0.9rem;">Email:</strong>
+                                hello@flamespizzeria.com
+                            </li>
+                        </ul>
+
+                        <h2 style="font-size: 2rem; text-transform: uppercase; margin-top: 50px; margin-bottom: 30px; color: var(--primary-color);">Opening Hours</h2>
+                        <ul style="color: var(--text-muted);">
+                            <li style="display: flex; justify-content: space-between; margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 5px;">
+                                <span>Mon - Thu:</span>
+                                <span>12:00 PM - 11:00 PM</span>
+                            </li>
+                            <li style="display: flex; justify-content: space-between; margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 5px;">
+                                <span>Friday:</span>
+                                <span>12:00 PM - 02:00 AM</span>
+                            </li>
+                            <li style="display: flex; justify-content: space-between; margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 5px;">
+                                <span>Saturday:</span>
+                                <span>11:00 AM - 02:00 AM</span>
+                            </li>
+                            <li style="display: flex; justify-content: space-between;">
+                                <span>Sunday:</span>
+                                <span>11:00 AM - 10:00 PM</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Reservation Form -->
+                    <div class="reveal" style="background: var(--surface-color); padding: 40px; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                        <h2 style="font-size: 2rem; text-transform: uppercase; margin-bottom: 30px;">Reserve a Table</h2>
+                        <form style="display: grid; gap: 20px;">
+                            <div>
+                                <label style="display: block; margin-bottom: 8px; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted);">Name</label>
+                                <input type="text" placeholder="Your Name" style="width: 100%; padding: 12px; background: #000; border: 1px solid #333; color: white; border-radius: 4px; outline: none;">
+                            </div>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                                <div>
+                                    <label style="display: block; margin-bottom: 8px; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted);">Date</label>
+                                    <input type="date" style="width: 100%; padding: 12px; background: #000; border: 1px solid #333; color: white; border-radius: 4px; outline: none;">
+                                </div>
+                                <div>
+                                    <label style="display: block; margin-bottom: 8px; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted);">Guests</label>
+                                    <select style="width: 100%; padding: 12px; background: #000; border: 1px solid #333; color: white; border-radius: 4px; outline: none;">
+                                        <option>2 Person</option>
+                                        <option>4 Person</option>
+                                        <option>Large Group</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div>
+                                <label style="display: block; margin-bottom: 8px; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted);">Message</label>
+                                <textarea placeholder="Special requests..." rows="4" style="width: 100%; padding: 12px; background: #000; border: 1px solid #333; color: white; border-radius: 4px; outline: none;"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Book Now</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Placeholder -->
+        <section class="reveal" style="height: 400px; background: #111; position: relative; overflow: hidden; margin-top: 100px;">
+            <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: url('assets/atmosphere1.jpg') center/cover; filter: grayscale(1) brightness(0.2);">
+                <div style="text-align: center; color: var(--primary-color); z-index: 1;">
+                    <span style="font-size: 3rem;">📍</span>
+                    <h3 style="margin-top: 10px; text-transform: uppercase; color: white;">Find Us Here</h3>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="assets/logo.jpg" alt="Flames Logo">
+                        <span>Flames</span>
+                    </a>
+                    <p>Creating unforgettable pizza experiences with fire, passion, and great music.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>123 Pizza Street, Rooftop</li>
+                        <li>+1 (234) 567-890</li>
+                        <li>hello@flamespizzeria.com</li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Flames Pizzeria. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

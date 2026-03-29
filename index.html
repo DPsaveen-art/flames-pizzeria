@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flames Pizzeria | The Most Energetic Pizza Experience</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="assets/logo.jpg">
+</head>
+<body>
+    <header>
+        <div class="container nav">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.jpg" alt="Flames Pizzeria Logo">
+                <span>Flames</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-nav-toggle">☰</div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('assets/food1.jpg') no-repeat center center/cover; height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center;">
+            <div class="container reveal">
+                <img src="assets/logo.jpg" alt="Flames Pizzeria" style="width: 150px; margin: 0 auto 30px; border-radius: 50%; box-shadow: 0 0 30px var(--primary-glow);">
+                <h1 style="font-size: clamp(3rem, 10vw, 6rem); text-transform: uppercase; line-height: 0.9; margin-bottom: 20px;">
+                    Ignite Your <br><span style="color: var(--primary-color);">Taste Buds</span>
+                </h1>
+                <p style="font-size: 1.25rem; max-width: 600px; margin: 0 auto 40px; color: #eee;">Experience the wood-fired perfection and vibrant rooftop atmosphere at Flames Pizzeria.</p>
+                <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                    <a href="menu.html" class="btn btn-primary">View Menu</a>
+                    <a href="contact.html" class="btn btn-outline">Reserve a Table</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="text-center reveal">
+                    <h2 class="section-title">Why Flames?</h2>
+                    <p class="section-subtitle">We don't just make pizza; we create an energetic dining experience that brings people together.</p>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                    <div class="reveal" style="background: var(--surface-color); padding: 40px; border-radius: 8px; border-bottom: 4px solid var(--primary-color);">
+                        <div style="font-size: 3rem; margin-bottom: 20px;">🔥</div>
+                        <h3>Wood-Fired Mastery</h3>
+                        <p style="color: var(--text-muted);">Authentic thin-crust pizzas baked to perfection in our custom-built wood ovens at 800°F.</p>
+                    </div>
+                    <div class="reveal" style="background: var(--surface-color); padding: 40px; border-radius: 8px; border-bottom: 4px solid var(--secondary-color); transition-delay: 0.2s;">
+                        <div style="font-size: 3rem; margin-bottom: 20px;">🎷</div>
+                        <h3>Vibrant Atmosphere</h3>
+                        <p style="color: var(--text-muted);">From live jazz nights to the buzzing energy of our rooftop seating, every meal is an event.</p>
+                    </div>
+                    <div class="reveal" style="background: var(--surface-color); padding: 40px; border-radius: 8px; border-bottom: 4px solid #fff; transition-delay: 0.4s;">
+                        <div style="font-size: 3rem; margin-bottom: 20px;">🍅</div>
+                        <h3>Fresh Ingredients</h3>
+                        <p style="color: var(--text-muted);">Sourced daily from local farmers to ensure every bite is bursting with natural flavor.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="reveal" style="position: relative; overflow: hidden; padding: 120px 0; text-align: center;">
+            <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -1;">
+                <img src="assets/atmosphere1.jpg" alt="Atmosphere" style="width: 100%; height: 100%; object-fit: cover; filter: brightness(0.35);">
+            </div>
+            <div class="container">
+                <h2 style="font-size: 3.5rem; text-transform: uppercase; margin-bottom: 20px;">Join the <span style="color: var(--primary-color);">Fire</span></h2>
+                <p style="font-size: 1.2rem; max-width: 700px; margin: 0 auto 40px;">Ready for the best pizza in town? Book your spot on our rooftop terrace today.</p>
+                <a href="contact.html" class="btn btn-primary">Book Now</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="assets/logo.jpg" alt="Flames Logo">
+                        <span>Flames</span>
+                    </a>
+                    <p>Creating unforgettable pizza experiences with fire, passion, and great music.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>123 Pizza Street, Rooftop</li>
+                        <li>+1 (234) 567-890</li>
+                        <li>hello@flamespizzeria.com</li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Flames Pizzeria. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

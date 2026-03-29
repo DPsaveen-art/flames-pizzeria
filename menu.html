@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Flames Pizzeria</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="assets/logo.jpg">
+</head>
+<body>
+    <header>
+        <div class="container nav">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.jpg" alt="Flames Pizzeria Logo">
+                <span>Flames</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-nav-toggle">☰</div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-padding" style="padding-top: 150px;">
+            <div class="container">
+                <div class="text-center reveal">
+                    <h1 class="section-title">Our Menu</h1>
+                    <p class="section-subtitle">Fuel your fire with our artisanal wood-fired pizzas and carefully curated sides.</p>
+                </div>
+
+                <!-- Menu Categories -->
+                <div class="menu-sections">
+                    <!-- Signature Pizzas -->
+                    <div class="reveal" style="margin-bottom: 80px;">
+                        <h2 style="font-size: 2.5rem; text-transform: uppercase; margin-bottom: 40px; border-left: 5px solid var(--primary-color); padding-left: 20px;">Signature Pizzas</h2>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px;">
+                            <div class="menu-item" style="display: flex; gap: 20px; background: var(--surface-color); padding: 20px; border-radius: 8px; transition: var(--transition-fast);">
+                                <img src="assets/food10.jpg" alt="Margherita" style="width: 100px; height: 100px; object-fit: cover; border-radius: 4px;">
+                                <div>
+                                    <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                                        <h3 style="color: var(--secondary-color);">Classic Margherita</h3>
+                                        <span style="font-weight: 800; color: var(--primary-color);">$14</span>
+                                    </div>
+                                    <p style="font-size: 0.9rem; color: var(--text-muted);">Tomato sauce, fresh mozzarella, basil, olive oil.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item" style="display: flex; gap: 20px; background: var(--surface-color); padding: 20px; border-radius: 8px;">
+                                <img src="assets/food11.jpg" alt="Pepperoni" style="width: 100px; height: 100px; object-fit: cover; border-radius: 4px;">
+                                <div>
+                                    <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                                        <h3 style="color: var(--secondary-color);">Spicy Pepperoni</h3>
+                                        <span style="font-weight: 800; color: var(--primary-color);">$16</span>
+                                    </div>
+                                    <p style="font-size: 0.9rem; color: var(--text-muted);">Double pepperoni, hot honey, mozzarella, chilli flakes.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item" style="display: flex; gap: 20px; background: var(--surface-color); padding: 20px; border-radius: 8px;">
+                                <img src="assets/food12.jpg" alt="Truffle" style="width: 100px; height: 100px; object-fit: cover; border-radius: 4px;">
+                                <div>
+                                    <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                                        <h3 style="color: var(--secondary-color);">Truffle Mushroom</h3>
+                                        <span style="font-weight: 800; color: var(--primary-color);">$18</span>
+                                    </div>
+                                    <p style="font-size: 0.9rem; color: var(--text-muted);">Wild mushrooms, truffle oil, roasted garlic, arugula.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item" style="display: flex; gap: 20px; background: var(--surface-color); padding: 20px; border-radius: 8px;">
+                                <img src="assets/food13.jpg" alt="BBQ Chicken" style="width: 100px; height: 100px; object-fit: cover; border-radius: 4px;">
+                                <div>
+                                    <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                                        <h3 style="color: var(--secondary-color);">Flames BBQ</h3>
+                                        <span style="font-weight: 800; color: var(--primary-color);">$17</span>
+                                    </div>
+                                    <p style="font-size: 0.9rem; color: var(--text-muted);">Grilled chicken, red onion, smoky BBQ sauce, cilantro.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sides & Starters -->
+                    <div class="reveal" style="margin-bottom: 80px;">
+                        <h2 style="font-size: 2.5rem; text-transform: uppercase; margin-bottom: 40px; border-left: 5px solid var(--primary-color); padding-left: 20px;">Sides & Starters</h2>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px;">
+                            <div class="menu-item" style="display: flex; gap: 20px; background: var(--surface-color); padding: 20px; border-radius: 8px;">
+                                <img src="assets/food2.jpg" alt="Garlic Bread" style="width: 100px; height: 100px; object-fit: cover; border-radius: 4px;">
+                                <div>
+                                    <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                                        <h3 style="color: var(--secondary-color);">Garlic Knots</h3>
+                                        <span style="font-weight: 800; color: var(--primary-color);">$8</span>
+                                    </div>
+                                    <p style="font-size: 0.9rem; color: var(--text-muted);">Buttery garlic knots served with marinara sauce.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item" style="display: flex; gap: 20px; background: var(--surface-color); padding: 20px; border-radius: 8px;">
+                                <img src="assets/food6.jpg" alt="Wings" style="width: 100px; height: 100px; object-fit: cover; border-radius: 4px;">
+                                <div>
+                                    <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                                        <h3 style="color: var(--secondary-color);">Fiery Wings</h3>
+                                        <span style="font-weight: 800; color: var(--primary-color);">$12</span>
+                                    </div>
+                                    <p style="font-size: 0.9rem; color: var(--text-muted);">Spicy buffalo wings with blue cheese dip.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Drinks & Desserts -->
+                    <div class="reveal">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
+                            <div>
+                                <h2 style="font-size: 2.2rem; text-transform: uppercase; margin-bottom: 30px; border-left: 5px solid var(--primary-color); padding-left: 20px;">Drinks</h2>
+                                <div style="background: var(--surface-color); padding: 25px; border-radius: 8px;">
+                                    <div style="display: flex; justify-content: space-between; margin-bottom: 15px;">
+                                        <span>Craft Beer (Draft)</span>
+                                        <span style="color: var(--primary-color); font-weight: 800;">$7</span>
+                                    </div>
+                                    <div style="display: flex; justify-content: space-between; margin-bottom: 15px;">
+                                        <span>Artisanal Lemonade</span>
+                                        <span style="color: var(--primary-color); font-weight: 800;">$5</span>
+                                    </div>
+                                    <div style="display: flex; justify-content: space-between;">
+                                        <span>Red/White Wine (Glass)</span>
+                                        <span style="color: var(--primary-color); font-weight: 800;">$9</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <h2 style="font-size: 2.2rem; text-transform: uppercase; margin-bottom: 30px; border-left: 5px solid var(--primary-color); padding-left: 20px;">Desserts</h2>
+                                <div style="background: var(--surface-color); padding: 25px; border-radius: 8px;">
+                                    <div style="display: flex; justify-content: space-between; margin-bottom: 15px;">
+                                        <span>Classic Tiramisu</span>
+                                        <span style="color: var(--primary-color); font-weight: 800;">$8</span>
+                                    </div>
+                                    <div style="display: flex; justify-content: space-between;">
+                                        <span>Nutella Pizza</span>
+                                        <span style="color: var(--primary-color); font-weight: 800;">$10</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu CTA -->
+        <section class="section-padding reveal text-center" style="background: var(--surface-color); margin-top: 80px;">
+            <div class="container">
+                <h2 style="margin-bottom: 20px; text-transform: uppercase;">Craving something else?</h2>
+                <p style="margin-bottom: 40px; color: var(--text-muted);">Call us for our daily specials or custom pizza requests.</p>
+                <a href="contact.html" class="btn btn-primary">Order Now</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="assets/logo.jpg" alt="Flames Logo">
+                        <span>Flames</span>
+                    </a>
+                    <p>Creating unforgettable pizza experiences with fire, passion, and great music.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>123 Pizza Street, Rooftop</li>
+                        <li>+1 (234) 567-890</li>
+                        <li>hello@flamespizzeria.com</li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Flames Pizzeria. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
